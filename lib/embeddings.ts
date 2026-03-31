@@ -1,0 +1,2 @@
+export { embedText } from "./ai";
+

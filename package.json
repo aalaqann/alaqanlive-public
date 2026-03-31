@@ -1,0 +1,32 @@
+{
+  "name": "alaqanlive",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "ai-manager": "ts-node scripts/aiManager.ts"
+  },
+  "dependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "next": "15.0.3",
+    "pg": "^8.13.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.2",
+    "@types/pg": "^8.20.0",
+    "autoprefixer": "^10.4.27",
+    "eslint": "^9.15.0",
+    "eslint-config-next": "15.0.3",
+    "tailwindcss": "^4.2.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
